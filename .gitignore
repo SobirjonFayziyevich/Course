@@ -14,6 +14,8 @@ __pycache__/
 # Datasets (kod o'zi qayta yuklab oladi)
 **/datasets/
 **/datasetlar/
+**/data
+12-dars/data/
 8-dars/data/
 *.tar.gz
 EOF
